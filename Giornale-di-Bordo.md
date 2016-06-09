@@ -6,11 +6,13 @@ In questa pagina descriveremo brevemente le attività svolte durante il tirocini
  * Per definire meglio i requisiti dell'applicazione sono stati prodotti dei mockup che rappresentano un esempio di user interface dell'app.
 
 # Day 2
-
- * Abbiamo iniziato a scrivere un prototipo di parser Java per leggere i dati di input dell'applicazione dal sito della scuola
+ * Abbiamo studiato i dati di input dell'applicazione che sono rappresentati da tabelle HTML.
+ * Abbiamo iniziato a scrivere un prototipo di parser Java per leggere i dati di input dell'applicazione dal sito della scuola utilizzando il package JSOUP per leggere le pagine HTML.
 
 # Day 3
- *
+ * Abbiamo testato l'efficacia del prototipo di parser dell'orario con l'utilizzo del debugger.
+ * Abbiamo studiato i dati di input per creare una struttura dati che potesse contenere in maniera efficace le informazione che servono per l'applicazione 
 # Day 4
- *
+ * Abbiamo creato il repository del codice che abbiamo implementato per la creazione del prototipo di parser e per contenere il codice dell'applicazione del cellulari che svilupperemo.
+ * ...
 
