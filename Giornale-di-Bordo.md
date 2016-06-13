@@ -15,6 +15,11 @@ In questa pagina descriveremo brevemente le attività svolte durante il tirocini
 
 # Day 4 (9/6/16)
  * Abbiamo creato il repository del codice che abbiamo implementato per la creazione del prototipo di parser e per contenere il codice dell'applicazione del cellulari che svilupperemo.
- * ...
+ * Abbiamo iniziato a sviluppare il prototipo di applicazione android usando l'ambiente di sviluppo android studio 2.0
+e le linee guida proposte da google per lo sviluppo di applicazioni android (https://developer.android.com/training/index.html)
 
 # Day 5 (10/6/16)
+ * Abbiamo creato un primo layout dell'applicazione partendo dai mockup precedentemente creati.
+
+# Day 6 (13/6/16)
+
