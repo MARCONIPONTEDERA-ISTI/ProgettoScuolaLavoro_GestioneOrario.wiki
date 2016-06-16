@@ -26,8 +26,10 @@ e le linee guida proposte da google per lo sviluppo di applicazioni android (htt
 
 # Day 7 (14/6/16)
 * Abbiamo implementato le funzionalità di ricerca dell'orario dati come parametri iniziali rispettivamente il professore o l'aula o la classe.
+
 # Day 8 (15/6/16)
 * Abbiamo testato e debuggato l'applicazione per eliminare eventuali bug di programmazione
+
 # Day 9 (16/6/16)
 * Abbiamo rilasciato il prototipo di applicazione l'applicazione sviluppata 
 
