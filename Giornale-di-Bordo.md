@@ -33,3 +33,22 @@ e le linee guida proposte da google per lo sviluppo di applicazioni android (htt
 # Day 9 (16/6/16)
 * Abbiamo rilasciato il prototipo di applicazione l'applicazione sviluppata 
 
+
+
+
+#Lista Riferimenti
+
+* https://developer.android.com/studio/index.html
+* http://html5today.it/tutorial/github-guida-per-principianti-per-contribuire-ad-un-progetto/
+* https://developer.android.com/index.html
+* http://guides.codepath.com/android/Handling-ProgressBars
+* http://www.101apps.co.za/index.php/articles/android-s-recyclerview-and-cardview-widgets.html
+* http://stackoverflow.com/questions/24471109/recyclerview-onclick
+* https://guides.codepath.com/android/material-design-primer
+* https://github.com/saulmm/Android-Material-Examples
+* http://guides.codepath.com/android/Ripple-Animation
+* http://guides.codepath.com/android#designing-and-styling-views
+* http://guides.codepath.com/android/Shared-Element-Activity-Transition
+* https://github.com/codepath/android_guides/wiki/Design-Support-Library
+* http://www.truiton.com/2015/03/android-cardview-example/
+* http://www.cristalab.com/tutoriales/introduccion-a-la-programacion-en-android-l-c113831l/
